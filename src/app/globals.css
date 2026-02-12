@@ -1,0 +1,256 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030712;
+  --color-foreground: #ededed;
+}
+
+/* Radial vignette */
+.bg-radial-vignette {
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(3, 7, 18, 0.8) 100%);
+}
+
+/* Float particles upward */
+@keyframes float {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(30px);
+    opacity: 0;
+  }
+}
+
+.animate-float {
+  animation: float linear infinite;
+}
+
+/* Orb drift */
+@keyframes orb-drift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(50px, -30px) scale(1.1);
+  }
+  50% {
+    transform: translate(-20px, 40px) scale(0.9);
+  }
+  75% {
+    transform: translate(-40px, -20px) scale(1.05);
+  }
+}
+
+.animate-orb-drift {
+  animation: orb-drift ease-in-out infinite;
+}
+
+/* Hex spin */
+@keyframes hex-spin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.animate-hex-spin {
+  animation: hex-spin linear infinite;
+}
+
+/* Grid pulse */
+@keyframes grid-pulse {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-grid-pulse {
+  animation: grid-pulse 4s ease-in-out infinite;
+}
+
+/* Letter entrance */
+@keyframes letter-enter {
+  0% {
+    transform: translateY(40px) rotateX(90deg) scale(0.5);
+    opacity: 0;
+    filter: blur(10px);
+  }
+  60% {
+    transform: translateY(-5px) rotateX(-5deg) scale(1.05);
+    opacity: 1;
+    filter: blur(0px);
+  }
+  100% {
+    transform: translateY(0) rotateX(0deg) scale(1);
+    opacity: 1;
+    filter: blur(0px);
+  }
+}
+
+.animate-letter-enter {
+  animation: letter-enter 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  opacity: 0;
+}
+
+/* Letter glow */
+@keyframes letter-glow {
+  0% {
+    opacity: 0;
+    color: transparent;
+  }
+  50% {
+    opacity: 0.6;
+    color: rgb(167, 139, 250);
+  }
+  100% {
+    opacity: 0;
+    color: transparent;
+  }
+}
+
+.animate-letter-glow {
+  animation: letter-glow 2s ease-in-out infinite;
+}
+
+/* Gradient shift */
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 100% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  75% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient-shift {
+  animation: gradient-shift 20s ease infinite;
+}
+
+/* Fade in up */
+@keyframes fade-in-up {
+  0% {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease forwards;
+}
+
+/* Fade in */
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease forwards;
+}
+
+/* Fade in slow */
+@keyframes fade-in-slow {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-slow {
+  animation: fade-in-slow 3s ease forwards;
+}
+
+/* Expand line */
+@keyframes expand-line {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 300px;
+  }
+}
+
+.animate-expand-line {
+  animation: expand-line 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  width: 0;
+}
+
+/* Pulse dot */
+@keyframes pulse-dot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 1;
+  }
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Scan line */
+@keyframes scan-line {
+  0% {
+    top: -128px;
+  }
+  100% {
+    top: calc(100% + 128px);
+  }
+}
+
+.animate-scan-line {
+  animation: scan-line 8s linear infinite;
+}
+
+/* Scroll data */
+@keyframes scroll-data {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.animate-scroll-data {
+  animation: scroll-data 15s linear infinite;
+}
+
+/* Writing mode vertical */
+.writing-mode-vertical {
+  writing-mode: vertical-rl;
+}
